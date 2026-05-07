@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lara Sofia</title>
+    <link rel="manifest" href="manifest.json">
+</head>
+<body style="text-align: center; font-family: Arial, sans-serif; background-color: #f4f4f4;">
+
+    <h1>App da Lara Sofia</h1>
+    
+    <div style="margin-top: 20px;">
+        <img src="icon.jpg" alt="Lara Sofia" style="width: 300px; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+    </div>
+
+    <p style="margin-top: 20px;">O projeto está pronto!</p>
+
+</body>
+</html>
